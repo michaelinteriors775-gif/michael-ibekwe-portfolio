@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Michael Ibekwe — Designer · Creator · Builder</title>
+  <meta name="description" content="Michael Ibekwe designs brands, edits video, runs social content, and builds software.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Michael Ibekwe — Designer · Creator · Builder">
+  <meta property="og:description" content="I design brands, edit video, run social content, and build software.">
+  <meta property="og:image" content="photo.jpeg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+  <!-- Sidebar (desktop) / sticky top bar (mobile) -->
+  <header class="sidebar" id="top">
+    <a class="sidebar__brand" href="#home" aria-label="Michael Ibekwe, back to top">
+      <span class="sidebar__name">Michael <br>Ibekwe</span>
+      <span class="sidebar__role">Designer · Creator · Builder</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-toggle__label">Menu</span>
+      <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+    </button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#home" data-nav="home"><span class="nav__num">01</span>Home</a></li>
+        <li><a href="#about" data-nav="about"><span class="nav__num">02</span>About</a></li>
+        <li><a href="#work" data-nav="work"><span class="nav__num">03</span>Work</a></li>
+        <li><a href="#contact" data-nav="contact"><span class="nav__num">04</span>Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar__foot">
+      <a href="mailto:michaelibekwe05@gmail.com">michaelibekwe05@gmail.com</a>
+      <div class="sidebar__social">
+        <a href="https://instagram.com/michael_designs_4_you" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://tiktok.com/@michaelibekwe" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- HERO -->
+    <section class="hero" id="home" data-section="home" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow reveal">Portfolio — 2026</p>
+        <h1 class="hero__title reveal" id="hero-title">Michael<br>Ibekwe</h1>
+        <p class="hero__tagline reveal">Designer · Creator · Builder</p>
+        <p class="hero__intro reveal">I design brands, edit video, run social content, and build software. I help businesses and creators look sharp, stay consistent, and get seen.</p>
+        <div class="hero__actions reveal">
+          <a class="btn btn--solid magnetic" href="#work"><span>See my work</span></a>
+          <a class="btn btn--ghost magnetic" href="#contact"><span>Get in touch</span></a>
+        </div>
+      </div>
+      <figure class="hero__photo reveal">
+        <div class="photo-frame">
+          <img src="photo.jpeg" alt="Black-and-white portrait of Michael Ibekwe" width="443" height="483" fetchpriority="high" decoding="async" data-fallback="MI">
+        </div>
+        <figcaption>Available for projects</figcaption>
+      </figure>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-label="Skills">
+      <div class="ticker__track">
+        <ul class="ticker__list">
+          <li>AI workflows</li><li>Social media analytics</li><li>Graphic design &amp; branding</li><li>Video editing</li><li>3D modelling &amp; animation</li><li>Voice-over</li><li>Web &amp; app builds</li>
+        </ul>
+        <ul class="ticker__list" aria-hidden="true">
+          <li>AI workflows</li><li>Social media analytics</li><li>Graphic design &amp; branding</li><li>Video editing</li><li>3D modelling &amp; animation</li><li>Voice-over</li><li>Web &amp; app builds</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about" data-section="about" aria-labelledby="about-title">
+      <div class="section__head">
+        <p class="eyebrow reveal">02 — About</p>
+        <h2 class="section__title reveal" id="about-title">Building things<br>from scratch.</h2>
+      </div>
+      <div class="about__body">
+        <p class="lead reveal">Creative, practical, and building things from scratch.</p>
+        <p class="reveal">I work independently and figure things out as I go, which means I am good at getting useful things done with limited resources. I am learning software development through AI-assisted tools and turning that learning into real projects.</p>
+        <dl class="stats reveal">
+          <div><dt>Disciplines</dt><dd>5</dd></div>
+          <div><dt>Brands served</dt><dd>4</dd></div>
+          <div><dt>Apps shipped</dt><dd>1<span>+1 in progress</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services" data-section="work" aria-labelledby="services-title">
+      <div class="section__head">
+        <p class="eyebrow reveal">03 — Services</p>
+        <h2 class="section__title reveal" id="services-title">What I can do<br>for you.</h2>
+      </div>
+      <ul class="cards cards--services">
+        <li class="card tilt reveal">
+          <span class="card__num">01</span>
+          <h3>Brand and graphic design</h3>
+          <p>Logos, social graphics, and visual identity.</p>
+          <ul class="tags" aria-label="Tools"><li>Figma</li><li>Canva</li><li>Photoshop</li></ul>
+          <a class="card__link" href="#contact">Tell me about your project <span aria-hidden="true">→</span></a>
+        </li>
+        <li class="card tilt reveal">
+          <span class="card__num">02</span>
+          <h3>Video editing</h3>
+          <p>Short-form edits for creators and brands: cuts, pacing, captions, and final exports.</p>
+          <ul class="tags" aria-label="Tools"><li>CapCut</li><li>Adobe</li></ul>
+          <a class="card__link" href="#contact">Tell me about your project <span aria-hidden="true">→</span></a>
+        </li>
+        <li class="card tilt reveal">
+          <span class="card__num">03</span>
+          <h3>Social media and analytics</h3>
+          <p>Content planning, posting, and performance tracking, with AI workflows to speed it up.</p>
+          <ul class="tags" aria-label="Tools"><li>Instagram</li><li>TikTok</li><li>Claude</li></ul>
+          <a class="card__link" href="#contact">Tell me about your project <span aria-hidden="true">→</span></a>
+        </li>
+        <li class="card tilt reveal">
+          <span class="card__num">04</span>
+          <h3>Web and app builds</h3>
+          <p>Landing pages and web apps, from first prototype to a live site.</p>
+          <ul class="tags" aria-label="Tools"><li>Claude</li><li>GitHub</li><li>Vercel</li></ul>
+          <a class="card__link" href="#contact">Tell me about your project <span aria-hidden="true">→</span></a>
+        </li>
+        <li class="card tilt reveal">
+          <span class="card__num">05</span>
+          <h3>3D and voice-over</h3>
+          <p>3D models, AI-assisted animation, and voice-overs.</p>
+          <ul class="tags" aria-label="Tools"><li>Blender</li><li>Leonardo AI</li><li>ElevenLabs</li></ul>
+          <a class="card__link" href="#contact">Tell me about your project <span aria-hidden="true">→</span></a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="section work" id="work" data-section="work" aria-labelledby="work-title">
+      <div class="section__head">
+        <p class="eyebrow reveal">04 — Work</p>
+        <h2 class="section__title reveal" id="work-title">Projects and<br>creative work.</h2>
+      </div>
+
+      <div class="filters reveal" role="group" aria-label="Filter work">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="software" aria-pressed="false">Software</button>
+        <button type="button" class="filter" data-filter="design" aria-pressed="false">Design</button>
+        <button type="button" class="filter" data-filter="content" aria-pressed="false">Content</button>
+        <button type="button" class="filter" data-filter="3d" aria-pressed="false">3D</button>
+      </div>
+      <p class="sr-only" aria-live="polite" id="filter-status"></p>
+
+      <ul class="cards cards--work">
+        <li class="card card--project tilt reveal" data-category="software">
+          <div class="card__top"><span class="card__kind">Project</span><span class="status status--dev">In development</span></div>
+          <h3>WORKIT</h3>
+          <p>A marketplace app.</p>
+          <ul class="tags" aria-label="Tags"><li>Marketplace app</li></ul>
+        </li>
+        <li class="card card--project tilt reveal" data-category="software">
+          <div class="card__top"><span class="card__kind">Project</span><span class="status status--live">Deployed</span></div>
+          <h3>CalConverter</h3>
+          <p>A web app combining a calculator and a currency converter.</p>
+          <ul class="tags" aria-label="Tags"><li>Web app</li><li>AI-assisted coding</li><li>GitHub</li><li>Vercel</li></ul>
+          <!-- To link the live site, replace YOUR-CALCONVERTER-URL and remove the "hidden" attribute -->
+          <a class="card__link" href="YOUR-CALCONVERTER-URL" target="_blank" rel="noopener" hidden>Visit live site <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="card tilt reveal" data-category="design">
+          <div class="card__top"><span class="card__kind">Creative</span></div>
+          <h3>Graphic design and branding</h3>
+          <p>Visual identity, social graphics, and digital branding.</p>
+          <ul class="tags" aria-label="Tags"><li>Figma</li><li>Canva</li><li>Adobe</li></ul>
+        </li>
+        <li class="card tilt reveal" data-category="content">
+          <div class="card__top"><span class="card__kind">Creative</span></div>
+          <h3>Social media and content</h3>
+          <p>Running business social accounts, planning content, and editing short-form video.</p>
+          <ul class="tags" aria-label="Tags"><li>Instagram</li><li>TikTok</li><li>CapCut</li></ul>
+        </li>
+        <li class="card tilt reveal" data-category="content">
+          <div class="card__top"><span class="card__kind">Creative</span></div>
+          <h3>Video editing</h3>
+          <p>Short-form edits, from cuts and pacing to captions and final export.</p>
+          <ul class="tags" aria-label="Tags"><li>CapCut</li><li>Adobe</li></ul>
+        </li>
+        <li class="card tilt reveal" data-category="3d">
+          <div class="card__top"><span class="card__kind">Creative</span></div>
+          <h3>3D modelling and animation</h3>
+          <p>3D models and animation, including AI-assisted animation workflows.</p>
+          <ul class="tags" aria-label="Tags"><li>Blender</li><li>Leonardo AI</li></ul>
+        </li>
+      </ul>
+    </section>
+
+    <!-- BRANDS -->
+    <section class="section brands" id="brands" data-section="work" aria-labelledby="brands-title">
+      <div class="section__head">
+        <p class="eyebrow reveal">05 — Clients</p>
+        <h2 class="section__title reveal" id="brands-title">Brands I have<br>worked with.</h2>
+      </div>
+      <ul class="brand-list">
+        <li class="brand reveal">
+          <span class="brand__logo"><img src="logos/cocos-logo.jpeg" alt="Coco's Cookies &amp; Creamery logo" width="72" height="72" loading="lazy" data-fallback="CC"></span>
+          <span class="brand__name"><a href="https://www.instagram.com/cocoscookiesandcreamery" target="_blank" rel="noopener">Coco's Cookies &amp; Creamery<span class="sr-only"> on Instagram (opens in a new tab)</span></a></span>
+          <span class="brand__ext" aria-hidden="true">↗</span>
+        </li>
+        <li class="brand reveal">
+          <span class="brand__logo"><img src="logos/miko-logo.jpeg" alt="Miko logo" width="72" height="72" loading="lazy" data-fallback="M"></span>
+          <span class="brand__name"><a href="https://www.instagram.com/miko_interior_funitures_" target="_blank" rel="noopener">Miko Interior Furniture<span class="sr-only"> on Instagram (opens in a new tab)</span></a></span>
+          <span class="brand__ext" aria-hidden="true">↗</span>
+        </li>
+        <li class="brand reveal">
+          <span class="brand__logo"><img src="logos/infiniti-logo.jpeg" alt="Infiniti Wears logo" width="72" height="72" loading="lazy" data-fallback="IW"></span>
+          <span class="brand__name"><a href="https://www.instagram.com/infinitiwears_ng_" target="_blank" rel="noopener">Infiniti Wears and Make More<span class="sr-only"> on Instagram (opens in a new tab)</span></a></span>
+          <span class="brand__ext" aria-hidden="true">↗</span>
+        </li>
+        <li class="brand brand--text reveal">
+          <span class="brand__name">Sunshine Cosmetics</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SKILLS & TOOLS -->
+    <section class="section skills" id="skills" data-section="about" aria-labelledby="skills-title">
+      <div class="section__head">
+        <p class="eyebrow reveal">06 — Toolkit</p>
+        <h2 class="section__title reveal" id="skills-title">Skills and tools.</h2>
+      </div>
+      <div class="skills__grid">
+        <div class="reveal">
+          <h3 class="skills__label">Skills</h3>
+          <ol class="skill-list">
+            <li>AI workflows</li>
+            <li>Social media analytics</li>
+            <li>Graphic design and branding</li>
+            <li>Video editing</li>
+            <li>3D modelling and animation</li>
+            <li>Voice-over</li>
+          </ol>
+        </div>
+        <div class="reveal">
+          <h3 class="skills__label">Tools</h3>
+          <ul class="pills">
+            <li>Canva</li><li>Claude</li><li>Figma</li><li>Photoshop</li><li>CapCut</li><li>Blender</li><li>Leonardo AI</li><li>ElevenLabs</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT (inverted) -->
+    <section class="section contact" id="contact" data-section="contact" aria-labelledby="contact-title">
+      <p class="eyebrow reveal">07 — Contact</p>
+      <h2 class="contact__title reveal" id="contact-title">Let us make<br>something sharp.</h2>
+      <p class="contact__intro reveal">Have a brand, video, social account, or app that needs work? Send a message and tell me about your project.</p>
+      <a class="btn btn--dark magnetic reveal" href="mailto:michaelibekwe05@gmail.com"><span>Email me</span></a>
+
+      <ul class="contact__list">
+        <li class="reveal"><span class="contact__label">Email</span><a href="mailto:michaelibekwe05@gmail.com">michaelibekwe05@gmail.com</a></li>
+        <li class="reveal"><span class="contact__label">Phone</span><a href="tel:+2349132187528">09132187528</a></li>
+        <li class="reveal"><span class="contact__label">Instagram</span><a href="https://instagram.com/michael_designs_4_you" target="_blank" rel="noopener">@michael_designs_4_you</a></li>
+        <li class="reveal"><span class="contact__label">TikTok</span><a href="https://tiktok.com/@michaelibekwe" target="_blank" rel="noopener">@michaelibekwe</a></li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year">2026</span> Michael Ibekwe</p>
+      <p>Designer · Creator · Builder</p>
+      <a href="#home" class="footer__top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
