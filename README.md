@@ -19,10 +19,10 @@ README.md
 File names are case-sensitive on Vercel: `photo.jpeg` is not the same as `Photo.JPEG` or `photo.jpg`.
 If an image is missing, the site shows initials in its place instead of a broken image.
 
-### Optional: link CalConverter
+### Live links
 
-In `index.html`, find `YOUR-CALCONVERTER-URL`, replace it with the live address
-(for example `https://your-calconverter.vercel.app`), and delete the word `hidden` from that same line.
+- Portfolio: https://michael-ibekwe-portfolio.vercel.app
+- CalConverter (linked from its project card): https://calexchange-app.vercel.app/
 
 ## Preview locally
 
